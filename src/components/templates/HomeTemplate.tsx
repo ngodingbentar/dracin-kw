@@ -8,6 +8,7 @@ interface HomeTemplateProps {
 
 export function HomeTemplate({ groups }: HomeTemplateProps) {
   const featuredDrama = groups[0]?.contentInfos[0];
+  console.log("groups", groups);
 
   return (
     <main className="min-h-screen bg-black pb-20">

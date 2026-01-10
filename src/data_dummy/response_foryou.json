@@ -1,0 +1,516 @@
+{
+  "contentType": 4,
+  "groupId": "1894729251567251457",
+  "contentName": "Semua Serial",
+  "contentModel": 13,
+  "contentInfos": [
+    {
+      "shortPlayId": "2008064997332418561",
+      "shortPlayLibraryId": "2008064961225707521",
+      "shortPlayName": "Kultivator Terkuat",
+      "shortPlayLabels": "[\"Fantasi dan Pahlawan Abadi\",\"Bangkit Kembali\",\"Sang Juara Kembali\"]",
+      "labelArray": [
+        "Fantasi dan Pahlawan Abadi",
+        "Bangkit Kembali",
+        "Sang Juara Kembali"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832036898324491",
+        "1983832036239818764",
+        "1983832036285956107"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2008064961225707521/1767771198501-4486647688554164-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "75.5K"
+    },
+    {
+      "shortPlayId": "2008005321325367298",
+      "shortPlayLibraryId": "2008004329577992194",
+      "shortPlayName": "Aku Hukum Selingkuhan Putriku",
+      "shortPlayLabels": "[\"Identitas Rahasia\",\"Menghukum Penjahat\",\"Kehidupan Kota\"]",
+      "labelArray": [
+        "Identitas Rahasia",
+        "Menghukum Penjahat",
+        "Kehidupan Kota"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1999056777395978247",
+        "1983832036294344714",
+        "1983832036889935883"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2008004329577992194/1767852436222-5969115224306316-3比4png~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "1K"
+    },
+    {
+      "shortPlayId": "2007737338314887170",
+      "shortPlayLibraryId": "2007737278839656449",
+      "shortPlayName": "Mawar Kesayanganku",
+      "shortPlayLabels": "[\"Cinta Tumbuh Perlahan\",\"Menghukum Penjahat\",\"Plot Twist\"]",
+      "labelArray": [
+        "Cinta Tumbuh Perlahan",
+        "Menghukum Penjahat",
+        "Plot Twist"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832091864064011",
+        "1983832092291883019",
+        "1983832091792760843"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2007737278839656449/1767756442124-1766046365424452-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "4.4K"
+    },
+    {
+      "shortPlayId": "2007645492007931906",
+      "shortPlayLibraryId": "2007645323628109825",
+      "shortPlayName": "Cinta Salah yang Tak Terulang",
+      "shortPlayLabels": "[\"Reinkarnasi Ganda\",\"Bangkit Kembali\",\"Romantis Perkotaan\"]",
+      "labelArray": [
+        "Reinkarnasi Ganda",
+        "Bangkit Kembali",
+        "Romantis Perkotaan"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832092187025420",
+        "1984208314792402951",
+        "1983832092736479243"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2007645323628109825/1767844170776-2164777292368415-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "2.9K"
+    },
+    {
+      "shortPlayId": "2007284162588041217",
+      "shortPlayLibraryId": "2007284114676506625",
+      "shortPlayName": "Permaisuri dari Rakyat",
+      "shortPlayLabels": "[\"Salah Mengira Identitas\",\"Romansa zaman dulu\",\"Menghukum Penjahat\"]",
+      "labelArray": [
+        "Salah Mengira Identitas",
+        "Romansa zaman dulu",
+        "Menghukum Penjahat"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832091629182987",
+        "1983832092962971660",
+        "1983832092291883019"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2007284114676506625/1767690618865-9783377888122702-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "45.7K"
+    },
+    {
+      "shortPlayId": "2007284162336382977",
+      "shortPlayLibraryId": "2007283330513625089",
+      "shortPlayName": "Pendekar Pedang Rasia Timur",
+      "shortPlayLabels": "[\"Dunia Persilatan\",\"Identitas Rahasia\",\"Drama Kolosal\"]",
+      "labelArray": [
+        "Dunia Persilatan",
+        "Identitas Rahasia",
+        "Drama Kolosal"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832036961239047",
+        "1999056777395978247",
+        "1983832036516642827"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2007283330513625089/1767605812813-6325505940556561-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "77.8K"
+    },
+    {
+      "shortPlayId": "2007282802391519233",
+      "shortPlayLibraryId": "2007282759631101954",
+      "shortPlayName": "Suamiku Alergi Wanita",
+      "shortPlayLabels": "[\"One Night Stand\",\"Cinta yang Kembali\",\"Menghukum Penjahat\"]",
+      "labelArray": [
+        "One Night Stand",
+        "Cinta yang Kembali",
+        "Menghukum Penjahat"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1984209208347541510",
+        "1983832091805343753",
+        "1983832092291883019"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2007282759631101954/1767593578038-9021879264626492-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "34.8K"
+    },
+    {
+      "shortPlayId": "2006303468160278529",
+      "shortPlayLibraryId": "2006303424211849217",
+      "shortPlayName": "Kakek Buyut Viral",
+      "shortPlayLabels": "[\"Bangkit Kembali\",\"Menghukum Penjahat\",\"Kepuasan\"]",
+      "labelArray": [
+        "Bangkit Kembali",
+        "Menghukum Penjahat",
+        "Kepuasan"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1984208314792402951",
+        "1983832092291883019",
+        "1983832091029397514"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2006303424211849217/1767776787818-6231408323468483-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "21.8K"
+    },
+    {
+      "shortPlayId": "2006274438090448898",
+      "shortPlayLibraryId": "2006274393600954370",
+      "shortPlayName": " Dokter Jenius: Jangan Baik Hati",
+      "shortPlayLabels": "[\"Menghukum Penjahat\",\"Hidup Kembali\",\"Fantasi Perkotaan\"]",
+      "labelArray": [
+        "Menghukum Penjahat",
+        "Hidup Kembali",
+        "Fantasi Perkotaan"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832036294344714",
+        "1983832036273373196",
+        "1983832036864770055"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2006274393600954370/1767500509828-3942098519415116-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "43.4K"
+    },
+    {
+      "shortPlayId": "2006211481197338626",
+      "shortPlayLibraryId": "2006211450028953602",
+      "shortPlayName": "Cintaku Prajurit Elit",
+      "shortPlayLabels": "[\"Menghukum Penjahat\",\"Bangkit Kembali\",\"Fantasi Perkotaan\"]",
+      "labelArray": [
+        "Menghukum Penjahat",
+        "Bangkit Kembali",
+        "Fantasi Perkotaan"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832036294344714",
+        "1983832036239818764",
+        "1983832036864770055"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2006211450028953602/1767346639871-0644491464735404-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "43.2K"
+    },
+    {
+      "shortPlayId": "2005965051534761985",
+      "shortPlayLibraryId": "2005965008119009282",
+      "shortPlayName": "Tuan Muda dan Pengawalnya",
+      "shortPlayLabels": "[\"Identitas Rahasia\",\"Kepuasan\",\"Fantasi Perkotaan\"]",
+      "labelArray": [
+        "Identitas Rahasia",
+        "Kepuasan",
+        "Fantasi Perkotaan"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1999056777395978247",
+        "1983832036390813708",
+        "1983832036864770055"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2005965008119009282/1767864937935-6213131733905943-3比4png~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "1K"
+    },
+    {
+      "shortPlayId": "2005958841607131138",
+      "shortPlayLibraryId": "2005958810992906241",
+      "shortPlayName": "Mimpi Lama Tak Kembali",
+      "shortPlayLabels": "[\"Menghukum Penjahat\",\"Hidup Kembali\",\"Bangkit Kembali\"]",
+      "labelArray": [
+        "Menghukum Penjahat",
+        "Hidup Kembali",
+        "Bangkit Kembali"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832092291883019",
+        "1983832091813732364",
+        "1984208314792402951"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2005958810992906241/1767771924676-9372953312064234-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "11.9K"
+    },
+    {
+      "shortPlayId": "2005956605238304769",
+      "shortPlayLibraryId": "2005956575252713474",
+      "shortPlayName": "Ayah dan Anaknya Sangat Berbahaya",
+      "shortPlayLabels": "[\"Menghukum Penjahat\",\"Sang Juara Kembali\",\"Fantasi Perkotaan\"]",
+      "labelArray": [
+        "Menghukum Penjahat",
+        "Sang Juara Kembali",
+        "Fantasi Perkotaan"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832036294344714",
+        "1983832036285956107",
+        "1983832036864770055"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2005956575252713474/1767601882885-0945671745586625-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "66.3K"
+    },
+    {
+      "shortPlayId": "2005953702380965889",
+      "shortPlayLibraryId": "2005953673499500546",
+      "shortPlayName": "Pengawalku Dewa Abadi",
+      "shortPlayLabels": "[\"Menghukum Penjahat\",\"Fantasi Perkotaan\",\"Identitas Rahasia\"]",
+      "labelArray": [
+        "Menghukum Penjahat",
+        "Fantasi Perkotaan",
+        "Identitas Rahasia"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832036294344714",
+        "1983832036864770055",
+        "1999056777395978247"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2005953673499500546/1767686969147-3300723503619175-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "36.3K"
+    },
+    {
+      "shortPlayId": "2005927123458711554",
+      "shortPlayLibraryId": "2005927092970315777",
+      "shortPlayName": "Ayah yang Menahan Badai",
+      "shortPlayLabels": "[\"Menghukum Penjahat\",\"Bangkit Kembali\",\"Perebutan Harta\"]",
+      "labelArray": [
+        "Menghukum Penjahat",
+        "Bangkit Kembali",
+        "Perebutan Harta"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832036294344714",
+        "1983832036239818764",
+        "1983832035958800395"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2005927092970315777/1767339174015-5508716604197529-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "10K"
+    },
+    {
+      "shortPlayId": "2005855920898969602",
+      "shortPlayLibraryId": "2005855885715775489",
+      "shortPlayName": "Jenderal Kami Seorang Wanita",
+      "shortPlayLabels": "[\"Salah Mengira Identitas\",\"Hidup Kembali\",\"Menghukum Penjahat\"]",
+      "labelArray": [
+        "Salah Mengira Identitas",
+        "Hidup Kembali",
+        "Menghukum Penjahat"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832091629182987",
+        "1983832091813732364",
+        "1983832092291883019"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2005855885715775489/1767322074645-6768412500246901-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "34.7K"
+    },
+    {
+      "shortPlayId": "2005603206649290753",
+      "shortPlayLibraryId": "2005603161050189826",
+      "shortPlayName": "Bangkit Setelah Dapat Kekuatan",
+      "shortPlayLabels": "[\"Bangkit Kembali\",\"Kekuatan Super\",\"Warisan Terbangkit\"]",
+      "labelArray": [
+        "Bangkit Kembali",
+        "Kekuatan Super",
+        "Warisan Terbangkit"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832036239818764",
+        "1983832036374036485",
+        "1983832035916857346"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2005603161050189826/1767599364203-2339429181059787-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "64.4K"
+    },
+    {
+      "shortPlayId": "2005602440594591746",
+      "shortPlayLibraryId": "2005602407848288258",
+      "shortPlayName": "Kembali ke Puncak Ring",
+      "shortPlayLabels": "[\"Menghukum Penjahat\",\"Bangkit Kembali\",\"Perjalanan Waktu\"]",
+      "labelArray": [
+        "Menghukum Penjahat",
+        "Bangkit Kembali",
+        "Perjalanan Waktu"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832036294344714",
+        "1983832036239818764",
+        "1983832036336287755"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2005602407848288258/1767251015064-3928823211260073-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 0,
+      "scriptName": null,
+      "scriptType": 0,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "19.9K"
+    },
+    {
+      "shortPlayId": "2005601732658991105",
+      "shortPlayLibraryId": "2005601700396404737",
+      "shortPlayName": "Kaisar, Musuhmu Aneh",
+      "shortPlayLabels": "[\"Perjalanan Waktu\",\"Hidup Kembali\",\"Romansa zaman dulu\"]",
+      "labelArray": [
+        "Perjalanan Waktu",
+        "Hidup Kembali",
+        "Romansa zaman dulu"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832091826315275",
+        "1983832091813732364",
+        "1983832092962971660"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2005601700396404737/1767336255950-4449837285626461-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 5,
+      "scriptName": "Baru",
+      "scriptType": 1,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "49.2K"
+    },
+    {
+      "shortPlayId": "2005596762245173250",
+      "shortPlayLibraryId": "2005596246944194562",
+      "shortPlayName": "Kehidupan Ganda Seorang Satpam",
+      "shortPlayLabels": "[\"Sang Juara Kembali\",\"Menghukum Penjahat\",\"Bangkit Kembali\"]",
+      "labelArray": [
+        "Sang Juara Kembali",
+        "Menghukum Penjahat",
+        "Bangkit Kembali"
+      ],
+      "isNewLabel": true,
+      "labelLanguageIds": [
+        "1983832036285956107",
+        "1983832036294344714",
+        "1983832036239818764"
+      ],
+      "shortPlayCover": "https://awscover.netshort.com/tos-vod-mya-v-da59d5a2040f5f77/imageG/production/2005596246944194562/1767246559287-.257424574980346-3比4jpg~tplv-vod-rs:540:720.webp",
+      "isChase": false,
+      "script": 0,
+      "scriptName": null,
+      "scriptType": 0,
+      "highImage": "",
+      "isNeedHighImage": false,
+      "heatScoreShow": "37.8K"
+    }
+  ],
+  "maxOffset": 21,
+  "heatShowSwitch": 0,
+  "freeEndTime": 1767947391145,
+  "freeConfigId": null,
+  "hiddenName": 0,
+  "highShowCount": 3,
+  "contentRemark": "all_series",
+  "completed": false
+}
